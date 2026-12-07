@@ -17,7 +17,7 @@ Create an empty GitHub repository and run these commands from the directory cont
 git init -b main
 git add .
 git commit -m "Build interactive Marvel movies and series portfolio"
-git remote add origin https://github.com/YOUR-USERNAME/marvel-movies.git
+git remote add origin https://github.com/SireeshaDunna/Marvel-Website-Clone.git
 git push -u origin main
 In the repository, choose Settings → Pages → Deploy from a branch → main → / (root), then Save.
 Files and credits
