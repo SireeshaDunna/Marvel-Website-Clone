@@ -4,7 +4,7 @@ Try the watchlist
 Choose Series, search for Loki, and open its title card. Select Save to collection, then open My collection in the header. Refresh the page to see the saved title persist in the same browser.
 Local preview
 Open index.html, or serve this folder using Python for reliable browser storage:
-py -m http.server 8000
+
 On macOS or Linux use python3 in place of py.
 Features
 - Switch between movies, series and saved titles. Search the active view by title or year.
