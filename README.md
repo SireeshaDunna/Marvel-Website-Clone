@@ -5,7 +5,7 @@ Choose Series, search for Loki, and open its title card. Select Save to collecti
 Local preview
 Open index.html, or serve this folder using Python for reliable browser storage:
 py -m http.server 8000
-On macOS or Linux use python3 in place of py. Visit http://localhost:8000.
+On macOS or Linux use python3 in place of py.
 Features
 - Switch between movies, series and saved titles. Search the active view by title or year.
 - Select a poster for a synopsis and a link to its official Marvel page. Save or remove titles from your browser’s collection.
